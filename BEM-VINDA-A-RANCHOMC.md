@@ -17,33 +17,19 @@
             margin: 0 auto;
             padding: 20px;
         }
-        h1 {
-            color: #f5c542;
-        }
-        a.button {
-            background-color: #b33939;
-            color: white;
-            padding: 10px 20px;
-            text-decoration: none;
-            border-radius: 5px;
-            display: inline-block;
-            margin: 10px;
-        }
         .section {
             background-color: #2e2e2e;
             padding: 15px;
             border-radius: 8px;
             margin: 15px 0;
         }
+        h2 {
+            font-size: 24px;
+        }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>RanchoMC</h1>
-        <div class="section">
-            <h2>👋 Introdução</h2>
-        </div>
-
         <div class="section">
             <h2>📜 Regras</h2>
         </div>
