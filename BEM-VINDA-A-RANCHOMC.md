@@ -33,14 +33,7 @@
         <div class="section">
             <h2>📜 Regras</h2>
         </div>
-
+<div class="container">
         <div class="section">
-            <h2>⚙️ Sistemas</h2>
+            <h2>📜 Regras</h2>
         </div>
-
-        <div class="section">
-            <h2>🎮 Como Jogar</h2>
-        </div>
-    </div>
-</body>
-</html>
